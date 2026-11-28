@@ -40,3 +40,9 @@ A static website with no build step. It runs on any free static host.
 For LinkedIn and WhatsApp link previews to show your photo, edit `index.html` and change
 `<meta property="og:image" content="assets/portrait.jpg">` to the full address, for example
 `https://<your-username>.github.io/assets/portrait.jpg`.
+
+## Security
+
+- The site is static: no database, login or server code, so the main risk is someone taking over the GitHub account.
+- `index.html` sets a Content Security Policy that only allows scripts from this site and fonts from Google Fonts. If you add a new outside service (for example Microsoft Clarity), its address must be added to the policy, or the browser will block it.
+- Keep two-factor authentication on for GitHub, and keep Settings > Pages > Enforce HTTPS turned on.
